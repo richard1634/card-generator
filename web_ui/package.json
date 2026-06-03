@@ -1,0 +1,16 @@
+{
+  "name": "i-need-you-to-write-a",
+  "version": "1.0.0",
+  "description": "This folder contains a small Python CLI for batch image generation with Google's Gemini API. Nano Banana Pro is the public nickname for the Gemini model ID `gemini-3-pro-image-preview`.",
+  "main": "card_maker_chunk.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright": "^1.60.0"
+  }
+}

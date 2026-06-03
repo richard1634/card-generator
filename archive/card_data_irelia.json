@@ -1,0 +1,13 @@
+{
+  "cost": "5",
+  "stat": "4",
+  "type_line": "CHAMPION UNIT • IRELIA • IONIA",
+  "name": "Irelia",
+  "subtitle": "FERVENT",
+  "keyword": "DEFLECT",
+  "rules": "(Opponents must pay 1 to choose me with a spell or ability.)\nWhen you choose or ready me, give me +1 shield this turn.",
+  "flavor": "Everyone has a purpose.",
+  "collector": "SFD • 225*/221",
+  "artist": "Custom Art",
+  "copyright": "©2025 RGI"
+}

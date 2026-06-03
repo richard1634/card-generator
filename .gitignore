@@ -1,0 +1,15 @@
+# API keys and credentials
+api_key.txt
+
+# Python cache folders
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS temporary files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+
